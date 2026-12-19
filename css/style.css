@@ -31,8 +31,10 @@ header{position:fixed;inset:0 0 auto;z-index:60;display:flex;align-items:center;
   box-shadow:0 2px 18px rgba(18,43,25,.12);transition:transform .35s ease}
 header.oculto{transform:translateY(-112%)}
 .marca{display:flex;align-items:center;text-decoration:none;flex-shrink:0}
-.logo-caixa{background:#fff;border:1px solid #e7dfca;border-radius:14px;padding:5px 12px;display:grid;place-items:center}
-.logo-caixa img{height:52px;width:auto}
+.marca-texto{display:grid;line-height:1;color:var(--verde-800)}
+.marca-texto small{font-size:.66rem;font-weight:600;letter-spacing:.42em;text-transform:uppercase;color:var(--dourado);margin-bottom:4px}
+.marca-texto strong{font-family:'Playfair Display',Georgia,serif;font-size:1.48rem;font-weight:600;letter-spacing:.01em;white-space:nowrap}
+.marca-texto em{font-style:italic;color:var(--verde-600)}
 nav{display:flex;gap:26px;margin-left:auto}
 nav a{color:var(--verde-800);text-decoration:none;font-weight:500;letter-spacing:.02em;position:relative;padding:4px 0}
 nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--dourado);transition:width .3s}
@@ -57,7 +59,7 @@ nav a:hover::after{width:100%}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--verde-900)}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% center}
 .hero-veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,28,15,.42) 0%,transparent 34%,rgba(10,28,15,.38) 62%,rgba(10,28,15,.88) 100%)}
 .hero-texto{position:relative;z-index:2;color:#fff;padding:150px 6vw 84px;max-width:900px}
 .hero h1{color:#fff;font-size:clamp(3rem,9vw,5.6rem);font-weight:600;margin:16px 0 18px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
@@ -170,9 +172,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--verde-600);outli
 
 /* ---------- Rodapé ---------- */
 footer{background:linear-gradient(180deg,var(--verde-800),var(--verde-900));color:#e6efe0;text-align:center;padding:70px 6vw 110px}
-.footer-logo{background:#fff;border-radius:20px;padding:14px 26px;display:inline-block;box-shadow:0 16px 40px rgba(0,0,0,.3)}
-.footer-logo img{height:92px;width:auto}
-.footer-nome{font-family:'Playfair Display',serif;font-size:1.7rem;color:#fff;margin-top:26px}
+.footer-nome{font-family:'Playfair Display',serif;font-size:2.15rem;font-weight:600;color:#fff}
+.footer-nome em{font-style:italic;color:var(--dourado-claro)}
 .footer-local{letter-spacing:.28em;text-transform:uppercase;font-size:.8rem;color:var(--dourado-claro);margin-top:6px}
 .social{display:flex;gap:14px;justify-content:center;margin:32px 0 8px;flex-wrap:wrap}
 .social a{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:600;
@@ -213,9 +214,10 @@ footer{background:linear-gradient(180deg,var(--verde-800),var(--verde-900));colo
 }
 @media(max-width:760px){
   .secao{padding:66px 5.5vw}
-  .logo-caixa{padding:4px 9px;border-radius:11px}
-  .logo-caixa img{height:42px}
-  .btn-topo{padding:10px 17px;font-size:.95rem}
+  .marca-texto small{font-size:.58rem;letter-spacing:.36em}
+  .marca-texto strong{font-size:1.18rem}
+  .btn-topo{padding:10px 15px;font-size:.9rem}
+  .hero>img{object-position:64% center}
   .hero-texto{padding:130px 6vw 72px}
   .hero-btns .btn{flex:1 1 100%}
   .rolar{display:none}
@@ -226,7 +228,7 @@ footer{background:linear-gradient(180deg,var(--verde-800),var(--verde-900));colo
   .galeria figcaption{opacity:1;padding:26px 12px 9px;font-size:.92rem}
   .mapa iframe{height:340px}
   form{padding:26px 22px}
-  .footer-logo img{height:76px}
+  .footer-nome{font-size:1.8rem}
   #lb-ant{left:10px}#lb-prox{right:10px}
   #lightbox button{width:48px;height:48px}
 }
